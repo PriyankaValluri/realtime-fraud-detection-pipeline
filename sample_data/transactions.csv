@@ -1,0 +1,135 @@
+txn_id,card_id,customer_id,timestamp,amount,currency,merchant,category,city,country,latitude,longitude,device_id,channel,status
+txn_00008,card_tok_002,cust_002,2026-12-20T08:06:00,167.9,USD,Bean There Coffee,coffee,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00089,card_tok_005,cust_005,2026-12-20T08:09:00,102.99,USD,City Fuel Station,fuel,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00004,card_tok_004,cust_004,2026-12-20T08:32:00,10.44,USD,Metro Pharmacy,pharmacy,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00108,card_tok_006,cust_006,2026-12-20T08:40:00,198.17,USD,Metro Pharmacy,pharmacy,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00013,card_tok_001,cust_001,2026-12-20T08:44:00,161.62,USD,City Fuel Station,fuel,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00016,card_tok_004,cust_004,2026-12-20T08:46:00,146.83,USD,Online Bookstore,online_retail,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00070,card_tok_004,cust_004,2026-12-20T08:51:00,144.86,USD,FreshMart Grocery,grocery,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00100,card_tok_004,cust_004,2026-12-20T08:52:00,23.94,USD,StreamMusic,subscription,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00064,card_tok_004,cust_004,2026-12-20T08:55:00,149.45,USD,City Fuel Station,fuel,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00024,card_tok_006,cust_006,2026-12-20T08:57:00,53.47,USD,FreshMart Grocery,grocery,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00081,card_tok_003,cust_003,2026-12-20T08:58:00,211.53,USD,City Fuel Station,fuel,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00078,card_tok_006,cust_006,2026-12-20T08:59:00,129.1,USD,FreshMart Grocery,grocery,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00065,card_tok_005,cust_005,2026-12-20T09:02:00,90.97,USD,Home Goods Store,retail,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00090,card_tok_006,cust_006,2026-12-20T09:15:00,120.13,USD,Online Bookstore,online_retail,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00069,card_tok_003,cust_003,2026-12-20T09:17:00,99.72,USD,City Fuel Station,fuel,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00017,card_tok_005,cust_005,2026-12-20T09:21:00,188.75,USD,City Fuel Station,fuel,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00047,card_tok_005,cust_005,2026-12-20T09:27:00,162.09,USD,City Fuel Station,fuel,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00071,card_tok_005,cust_005,2026-12-20T09:35:00,204.1,USD,Metro Pharmacy,pharmacy,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00011,card_tok_005,cust_005,2026-12-20T09:44:00,24.03,USD,City Fuel Station,fuel,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00095,card_tok_005,cust_005,2026-12-20T09:46:00,206.81,USD,Bean There Coffee,coffee,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00066,card_tok_006,cust_006,2026-12-20T09:51:00,57.71,USD,Metro Pharmacy,pharmacy,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00033,card_tok_003,cust_003,2026-12-20T09:52:00,37.01,USD,Bean There Coffee,coffee,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00001,card_tok_001,cust_001,2026-12-20T09:54:00,9.4,USD,Online Bookstore,online_retail,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00037,card_tok_001,cust_001,2026-12-20T09:57:00,151.25,USD,Online Bookstore,online_retail,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00054,card_tok_006,cust_006,2026-12-20T10:03:00,57.55,USD,City Fuel Station,fuel,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00107,card_tok_005,cust_005,2026-12-20T10:10:00,13.04,USD,Home Goods Store,retail,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00102,card_tok_006,cust_006,2026-12-20T10:13:00,141.62,USD,Online Bookstore,online_retail,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00091,card_tok_001,cust_001,2026-12-20T10:15:00,205.58,USD,City Fuel Station,fuel,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00105,card_tok_003,cust_003,2026-12-20T10:32:00,121.85,USD,Home Goods Store,retail,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00042,card_tok_006,cust_006,2026-12-20T10:36:00,84.77,USD,Bean There Coffee,coffee,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00077,card_tok_005,cust_005,2026-12-20T10:38:00,45.02,USD,Metro Pharmacy,pharmacy,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00111,card_tok_003,cust_003,2026-12-20T10:38:00,203.96,USD,Metro Pharmacy,pharmacy,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00039,card_tok_003,cust_003,2026-12-20T10:41:00,102.0,USD,Online Bookstore,online_retail,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00103,card_tok_001,cust_001,2026-12-20T10:45:00,164.11,USD,StreamMusic,subscription,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00019,card_tok_001,cust_001,2026-12-20T10:46:00,83.96,USD,Metro Pharmacy,pharmacy,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00112,card_tok_004,cust_004,2026-12-20T10:46:00,214.86,USD,Bean There Coffee,coffee,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00022,card_tok_004,cust_004,2026-12-20T10:47:00,103.85,USD,Online Bookstore,online_retail,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00074,card_tok_002,cust_002,2026-12-20T10:48:00,85.86,USD,StreamMusic,subscription,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00072,card_tok_006,cust_006,2026-12-20T10:50:00,91.79,USD,QuickRide,transport,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00021,card_tok_003,cust_003,2026-12-20T10:55:00,119.37,USD,Metro Pharmacy,pharmacy,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00121,card_tok_001,cust_001,2026-12-20T11:00:00,180,USD,Electronics Outlet,electronics,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00122,card_tok_001,cust_001,2026-12-20T11:02:00,220,USD,Electronics Outlet,electronics,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00123,card_tok_001,cust_001,2026-12-20T11:04:00,260,USD,Electronics Outlet,electronics,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00124,card_tok_001,cust_001,2026-12-20T11:06:00,300,USD,Electronics Outlet,electronics,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00068,card_tok_002,cust_002,2026-12-20T11:07:00,64.17,USD,Metro Pharmacy,pharmacy,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00125,card_tok_001,cust_001,2026-12-20T11:08:00,340,USD,Electronics Outlet,electronics,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00082,card_tok_004,cust_004,2026-12-20T11:10:00,18.8,USD,City Fuel Station,fuel,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00126,card_tok_001,cust_001,2026-12-20T11:10:00,380,USD,Electronics Outlet,electronics,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00062,card_tok_002,cust_002,2026-12-20T11:14:00,24.37,USD,StreamMusic,subscription,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00098,card_tok_002,cust_002,2026-12-20T11:35:00,159.0,USD,Metro Pharmacy,pharmacy,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00026,card_tok_002,cust_002,2026-12-20T11:36:00,201.24,USD,Home Goods Store,retail,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00051,card_tok_003,cust_003,2026-12-20T11:36:00,204.65,USD,Metro Pharmacy,pharmacy,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00027,card_tok_003,cust_003,2026-12-20T11:37:00,145.57,USD,StreamMusic,subscription,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00073,card_tok_001,cust_001,2026-12-20T11:38:00,190.76,USD,FreshMart Grocery,grocery,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00010,card_tok_004,cust_004,2026-12-20T11:40:00,210.76,USD,Home Goods Store,retail,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00007,card_tok_001,cust_001,2026-12-20T11:45:00,101.03,USD,Online Bookstore,online_retail,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00056,card_tok_002,cust_002,2026-12-20T11:45:00,5.55,USD,FreshMart Grocery,grocery,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00117,card_tok_003,cust_003,2026-12-20T11:47:00,47.11,USD,QuickRide,transport,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00119,card_tok_005,cust_005,2026-12-20T11:48:00,9.11,USD,Metro Pharmacy,pharmacy,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00057,card_tok_003,cust_003,2026-12-20T11:54:00,18.56,USD,FreshMart Grocery,grocery,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00005,card_tok_005,cust_005,2026-12-20T11:58:00,113.16,USD,FreshMart Grocery,grocery,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00083,card_tok_005,cust_005,2026-12-20T12:00:00,91.22,USD,Metro Pharmacy,pharmacy,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00127,card_tok_002,cust_002,2026-12-20T12:00:00,4200.0,USD,Luxury Watch Store,luxury,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00087,card_tok_003,cust_003,2026-12-20T12:04:00,61.37,USD,Bean There Coffee,coffee,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00046,card_tok_004,cust_004,2026-12-20T12:05:00,16.51,USD,City Fuel Station,fuel,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00061,card_tok_001,cust_001,2026-12-20T12:08:00,173.48,USD,StreamMusic,subscription,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00002,card_tok_002,cust_002,2026-12-20T12:10:00,52.21,USD,City Fuel Station,fuel,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00092,card_tok_002,cust_002,2026-12-20T12:10:00,83.82,USD,Bean There Coffee,coffee,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00029,card_tok_005,cust_005,2026-12-20T12:12:00,164.92,USD,Online Bookstore,online_retail,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00109,card_tok_001,cust_001,2026-12-20T12:15:00,148.06,USD,Home Goods Store,retail,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00086,card_tok_002,cust_002,2026-12-20T12:27:00,48.12,USD,Home Goods Store,retail,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00096,card_tok_006,cust_006,2026-12-20T12:30:00,28.93,USD,City Fuel Station,fuel,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00099,card_tok_003,cust_003,2026-12-20T12:30:00,113.17,USD,Online Bookstore,online_retail,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00050,card_tok_002,cust_002,2026-12-20T12:31:00,117.98,USD,StreamMusic,subscription,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00075,card_tok_003,cust_003,2026-12-20T12:31:00,204.13,USD,QuickRide,transport,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00020,card_tok_002,cust_002,2026-12-20T12:33:00,155.59,USD,City Fuel Station,fuel,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00115,card_tok_001,cust_001,2026-12-20T12:33:00,38.39,USD,City Fuel Station,fuel,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00101,card_tok_005,cust_005,2026-12-20T12:43:00,13.52,USD,Home Goods Store,retail,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00059,card_tok_005,cust_005,2026-12-20T12:45:00,148.5,USD,Metro Pharmacy,pharmacy,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00076,card_tok_004,cust_004,2026-12-20T12:52:00,95.37,USD,QuickRide,transport,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00128,card_tok_003,cust_003,2026-12-20T13:00:00,65.0,USD,FreshMart Grocery,grocery,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00041,card_tok_005,cust_005,2026-12-20T13:05:00,185.8,USD,Metro Pharmacy,pharmacy,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00088,card_tok_004,cust_004,2026-12-20T13:07:00,102.76,USD,City Fuel Station,fuel,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00052,card_tok_004,cust_004,2026-12-20T13:19:00,90.18,USD,Home Goods Store,retail,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00079,card_tok_001,cust_001,2026-12-20T13:21:00,16.35,USD,QuickRide,transport,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00025,card_tok_001,cust_001,2026-12-20T13:23:00,90.65,USD,City Fuel Station,fuel,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00044,card_tok_002,cust_002,2026-12-20T13:31:00,109.54,USD,City Fuel Station,fuel,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00058,card_tok_004,cust_004,2026-12-20T13:38:00,19.31,USD,Metro Pharmacy,pharmacy,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00129,card_tok_003,cust_003,2026-12-20T13:40:00,310.0,USD,Beach Resort Shop,retail,Miami,US,25.7617,-80.1918,device_home_3,pos,approved
+txn_00055,card_tok_001,cust_001,2026-12-20T13:46:00,8.54,USD,Metro Pharmacy,pharmacy,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00038,card_tok_002,cust_002,2026-12-20T13:48:00,28.1,USD,StreamMusic,subscription,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00118,card_tok_004,cust_004,2026-12-20T13:58:00,69.92,USD,Metro Pharmacy,pharmacy,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00130,card_tok_004,cust_004,2026-12-20T14:00:00,950.0,USD,Online Electronics,online_retail,Denver,US,39.7392,-104.9903,device_unknown_99,online,approved
+txn_00063,card_tok_003,cust_003,2026-12-20T14:02:00,95.49,USD,QuickRide,transport,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00012,card_tok_006,cust_006,2026-12-20T14:07:00,187.06,USD,Online Bookstore,online_retail,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00015,card_tok_003,cust_003,2026-12-20T14:10:00,128.71,USD,City Fuel Station,fuel,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00031,card_tok_001,cust_001,2026-12-20T14:10:00,51.37,USD,Bean There Coffee,coffee,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00045,card_tok_003,cust_003,2026-12-20T14:11:00,193.8,USD,Online Bookstore,online_retail,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00014,card_tok_002,cust_002,2026-12-20T14:27:00,21.02,USD,Online Bookstore,online_retail,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00018,card_tok_006,cust_006,2026-12-20T14:29:00,64.04,USD,Home Goods Store,retail,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00035,card_tok_005,cust_005,2026-12-20T14:30:00,132.71,USD,QuickRide,transport,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00116,card_tok_002,cust_002,2026-12-20T14:31:00,192.39,USD,QuickRide,transport,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00120,card_tok_006,cust_006,2026-12-20T14:48:00,74.9,USD,City Fuel Station,fuel,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00131,card_tok_005,cust_005,2026-12-20T15:00:00,500.0,USD,ATM Withdrawal,atm,Miami,US,25.7617,-80.1918,device_home_5,atm,declined
+txn_00114,card_tok_006,cust_006,2026-12-20T15:01:00,177.28,USD,Metro Pharmacy,pharmacy,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00113,card_tok_005,cust_005,2026-12-20T15:02:00,9.35,USD,Home Goods Store,retail,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00132,card_tok_005,cust_005,2026-12-20T15:04:00,500.0,USD,ATM Withdrawal,atm,Miami,US,25.7617,-80.1918,device_home_5,atm,declined
+txn_00133,card_tok_005,cust_005,2026-12-20T15:08:00,500.0,USD,ATM Withdrawal,atm,Miami,US,25.7617,-80.1918,device_home_5,atm,declined
+txn_00085,card_tok_001,cust_001,2026-12-20T15:09:00,145.99,USD,Home Goods Store,retail,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00009,card_tok_003,cust_003,2026-12-20T15:12:00,77.49,USD,Bean There Coffee,coffee,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00034,card_tok_004,cust_004,2026-12-20T15:12:00,132.82,USD,StreamMusic,subscription,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00134,card_tok_005,cust_005,2026-12-20T15:15:00,450.0,USD,ATM Withdrawal,atm,Miami,US,25.7617,-80.1918,device_home_5,atm,approved
+txn_00053,card_tok_005,cust_005,2026-12-20T15:28:00,198.32,USD,QuickRide,transport,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00093,card_tok_003,cust_003,2026-12-20T15:28:00,184.09,USD,Online Bookstore,online_retail,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00028,card_tok_004,cust_004,2026-12-20T15:49:00,34.86,USD,Bean There Coffee,coffee,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00049,card_tok_001,cust_001,2026-12-20T16:06:00,208.52,USD,Bean There Coffee,coffee,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00040,card_tok_004,cust_004,2026-12-20T16:32:00,168.58,USD,City Fuel Station,fuel,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00080,card_tok_002,cust_002,2026-12-20T16:34:00,202.59,USD,Bean There Coffee,coffee,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00032,card_tok_002,cust_002,2026-12-20T16:41:00,110.6,USD,FreshMart Grocery,grocery,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00036,card_tok_006,cust_006,2026-12-20T17:01:00,58.31,USD,FreshMart Grocery,grocery,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00094,card_tok_004,cust_004,2026-12-20T17:01:00,5.69,USD,Online Bookstore,online_retail,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00048,card_tok_006,cust_006,2026-12-20T17:05:00,169.42,USD,Bean There Coffee,coffee,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00067,card_tok_001,cust_001,2026-12-20T17:09:00,100.9,USD,StreamMusic,subscription,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00043,card_tok_001,cust_001,2026-12-20T17:12:00,209.96,USD,FreshMart Grocery,grocery,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00060,card_tok_006,cust_006,2026-12-20T17:12:00,32.58,USD,QuickRide,transport,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00003,card_tok_003,cust_003,2026-12-20T17:18:00,22.78,USD,StreamMusic,subscription,Seattle,US,47.6062,-122.3321,device_home_3,pos,approved
+txn_00097,card_tok_001,cust_001,2026-12-20T17:26:00,37.58,USD,Online Bookstore,online_retail,Dallas,US,32.7767,-96.797,device_home_1,pos,approved
+txn_00023,card_tok_005,cust_005,2026-12-20T17:30:00,51.44,USD,Home Goods Store,retail,Miami,US,25.7617,-80.1918,device_home_5,pos,approved
+txn_00110,card_tok_002,cust_002,2026-12-20T17:33:00,194.97,USD,StreamMusic,subscription,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00006,card_tok_006,cust_006,2026-12-20T17:34:00,46.95,USD,StreamMusic,subscription,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00104,card_tok_002,cust_002,2026-12-20T17:34:00,6.09,USD,City Fuel Station,fuel,Chicago,US,41.8781,-87.6298,device_home_2,pos,approved
+txn_00084,card_tok_006,cust_006,2026-12-20T17:52:00,132.42,USD,City Fuel Station,fuel,New York,US,40.7128,-74.006,device_home_6,pos,approved
+txn_00106,card_tok_004,cust_004,2026-12-20T17:56:00,123.35,USD,StreamMusic,subscription,Denver,US,39.7392,-104.9903,device_home_4,pos,approved
+txn_00030,card_tok_006,cust_006,2026-12-20T17:58:00,96.54,USD,StreamMusic,subscription,New York,US,40.7128,-74.006,device_home_6,pos,approved
