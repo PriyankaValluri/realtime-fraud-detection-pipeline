@@ -1,0 +1,5 @@
+# Only needed for the streaming version. The local demo and the
+# tests run on the Python standard library alone.
+kafka-python>=2.0.2
+# pyspark is usually installed with the Spark distribution instead:
+# pyspark>=3.5.0
