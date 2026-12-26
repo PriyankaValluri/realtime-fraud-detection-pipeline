@@ -1,0 +1,26 @@
+# Example configuration. Copy to config.yml and adjust.
+# Thresholds here mirror the defaults in src/rules_engine.py.
+
+kafka:
+  bootstrap_servers: localhost:9092
+  topic: card-transactions
+  consumer_group: fraud-detection
+
+spark:
+  app_name: realtime-fraud-detection
+  checkpoint_dir: /tmp/fraud-checkpoint
+  trigger_seconds: 10
+
+rules:
+  velocity_max_txns: 5
+  velocity_window_minutes: 10
+  high_amount: 1500.00
+  new_device_amount: 500.00
+  max_travel_kmh: 900
+  decline_max: 3
+  decline_window_minutes: 30
+
+alerts:
+  # Where alerts would go in a fuller version.
+  warehouse_table: fraud_alerts
+  transactions_table: transactions
